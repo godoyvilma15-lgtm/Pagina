@@ -1,0 +1,221 @@
+/* ===== RESET Y CONFIGURACIÓN GENERAL ===== */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* evita scroll horizontal */
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f2f2;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box; /* padding y border no aumentan ancho */
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  width: 100%;             /* ocupa toda la pantalla */
+  background: #08273b;     /* color de fondo */
+  color: white;
+  padding: 12px 0;         /* padding arriba y abajo */
+  display: flex;
+  justify-content: center; /* centra horizontalmente el contenido */
+  align-items: center;     /* centra verticalmente */
+  font-size: 14px;
+  flex-direction: column; 
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container {
+  background: white;                  /* fondo blanco */
+  margin: 25px auto;                  /* centrado horizontal */
+  padding: 25px;                      /* espacio interno */
+  box-shadow: 0 0 5px rgba(0,0,0,0.1); /* sombra opcional */
+  line-height: 2.1;
+}
+
+/* ===== TITULOS ===== */
+.top-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.top-title h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: normal;
+}
+
+.top-title a {
+  color: #0b4f7c;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-top: 5px;
+}
+
+/* ===== LINEA DE DIVISIÓN ===== */
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 15px 0;
+}
+
+/* ===== PERFIL ===== */
+.perfil {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== COLUMNAS ===== */
+.datos {
+  min-width: 300px;
+}
+
+/* ===== TEXTO ===== */
+.datos p,
+.indices span {
+  font-size: 14px;
+  color: #444;
+  margin: 4px 0;
+}
+
+/* ===== INDICES EN LA MISMA LINEA ===== */
+.indices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  margin-top: 4px;
+}
+
+/* ===== SECCIONES ===== */
+.section {
+  background: #005f8f;
+  color: white;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-top: 25px;
+  font-size: 17px;
+  text-align: center;
+}
+
+/* ===== TABLAS ===== */
+.tabla-full {
+  width: calc(100% - 50px); /* 25px a cada lado */
+  margin-left: 25px;
+  margin-right: 25px;
+  border-collapse: collapse; 
+}
+
+/* título azul encima de la tabla */
+.titulo-tabla {
+  background: #005f8f;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  text-align: center;
+  border-radius: 4px 4px 0 0;
+  font-size: 14px;
+}
+
+/* tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 13px;
+}
+
+th {
+  background: #005f8f;
+  color: white;
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+td {
+  padding: 8px;
+  border: 1px solid #ddd;
+}
+
+/* filas alternas */
+tbody tr:nth-child(even) {
+  background: #f7f7f7;
+}
+
+.unah-footer {
+  background-color: #0b4f7c;
+  color: white;
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.footer-left p {
+  margin: 4px 0;
+}
+
+.footer-title {
+  color: #f4c430; /* amarillo */
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.footer-mail {
+  color: #f4c430; /* amarillo */
+}
+
+.footer-right {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  width: 38px;
+  height: 38px;
+  background: white;
+  color: #0b4f7c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+
